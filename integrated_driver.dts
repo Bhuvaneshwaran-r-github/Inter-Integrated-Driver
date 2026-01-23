@@ -1,0 +1,53 @@
+/dts-v1/;
+/plugin/;
+
+/ {
+    compatible = "brcm,bcm2835";
+
+    fragment@0 {
+        target = <&i2c1>;
+        __overlay__ {
+            status = "okay";
+	    #address-cells=<1>;
+	    #size-cells=<0>;
+
+            bmp280: bmp280@76 {
+                compatible = "myown,mybmp280";
+                reg = <0x76>;
+            };
+
+            ssd1306: ssd1306@3c {
+                compatible = "myssd,myssd1306";
+                reg = <0x3c>;
+            };
+        };
+    };
+
+    fragment@1 {
+        target = <&uart1>;
+        __overlay__ {
+            echodev {
+                compatible = "brightlight,echodev";
+                status = "okay";
+            };
+        };
+    };
+   
+   fragment@2{
+	target=<&spi0>;
+	__overlay__{
+	#address-cells =<1>;
+	#size-cells=<0>;
+	status="okay";
+
+	sdspi@0{
+		compatible="myown,mysdspi";
+		reg=<0>;
+		spi-max-frequency=<400000>;
+		spi-cpol;
+		spi-cpha;
+		status="okay";
+		};
+	};
+};
+};
