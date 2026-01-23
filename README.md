@@ -163,13 +163,13 @@ integrated-device-driver/
 
 ### File Details
 
-| File | Description | Size |
-|------|-------------|------|
-| `integrated_Driver.c` | Core kernel module implementing all drivers | ~33KB |
-| `integrated_driver.dts` | Device Tree Overlay for hardware configuration | ~1KB |
-| `Makefile` | Build automation for module and DTB | ~300B |
-| `user_app.c` | Simple userspace reader application | ~1KB |
-| `user_app2.c` | Enhanced userspace app with live display | ~1KB |
+| File | Description |
+|------|-------------|
+| `integrated_Driver.c` | Core kernel module implementing all drivers |
+| `integrated_driver.dts` | Device Tree Overlay for hardware configuration |
+| `Makefile` | Build automation for module and DTB |
+| `user_app.c` | Simple userspace reader application |
+| `user_app2.c` | Enhanced userspace app with live display |
 
 ---
 
