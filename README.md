@@ -29,7 +29,7 @@ This project implements a production-ready Linux device driver that integrates f
 | Category | Technology |
 |----------|------------|
 | **Target Platform** | Raspberry Pi (BCM2835/BCM2711) |
-| **Kernel Version** | Linux 5.x+ |
+| **Kernel Version** | Linux 6.12.34+rpt-rpi-v8 |
 | **Programming Language** | C (Kernel Module) |
 | **Build System** | Makefile with Kbuild |
 | **Device Configuration** | Device Tree Overlay (DTS/DTB) |
